@@ -1,0 +1,9 @@
+# Edit `login` to match GitHub usernames in your org.
+team:
+  - login: your-github-login
+    capacity_sp: 8
+
+sprints:
+  - name: "Sprint 1"
+    start: "2026-04-01"
+    end: "2026-04-14"

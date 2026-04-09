@@ -1,0 +1,5 @@
+{
+  "_comment": "Optional. shipshape predict uses rolling average of completed_sp.",
+  "default_velocity": 8,
+  "sprints": []
+}
